@@ -8,4 +8,4 @@
 
 Сборка: devkitA64, актуальный libnx и portlibs. Выполните `git submodule update --init --recursive`, затем `make`. GitHub Actions собирает закреплённый libnx с API HOS 23 и проверяет формат и подпись оверлея. Релизы публикуются только для тегов `v*`.
 
-Оригинал: [masagrator/ReverseNX-RT](https://github.com/masagrator/ReverseNX-RT). Форк основан на версии ppkantorski с библиотекой [libryazhahand](https://github.com/Dimasick-git/libryazhahand); поддержка — Dimasick-git. Лицензия находится в `LICENSE`.
+Оригинал: [masagrator/ReverseNX-RT](https://github.com/masagrator/ReverseNX-RT). Форк основан на версии ppkantorski с библиотекой [libryazhahand](https://github.com/Dimasick-git/libryazhahand-deko); поддержка — Dimasick-git. Лицензия находится в `LICENSE`.
